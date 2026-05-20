@@ -1,0 +1,70 @@
+[
+    {
+        "description": "",
+        "elements": [
+            {
+                "description": "",
+                "id": "feature-to-test-login-functionality;check-the-login-functionality-with-valid-credentials",
+                "keyword": "Scenario",
+                "line": 5,
+                "name": "Check the login functionality with valid credentials",
+                "start_timestamp": "2025-03-22T12:01:32.015Z",
+                "steps": [
+                    {
+                        "keyword": "Given ",
+                        "line": 7,
+                        "match": {
+                            "location": "StepsDefinationsFile.LoginPage.user_is_on_login_page()"
+                        },
+                        "name": "user is on login page",
+                        "result": {
+                            "duration": 1011600,
+                            "status": "passed"
+                        }
+                    },
+                    {
+                        "keyword": "When ",
+                        "line": 8,
+                        "match": {
+                            "location": "StepsDefinationsFile.LoginPage.user_enters_username()"
+                        },
+                        "name": "user enters username",
+                        "result": {
+                            "status": "passed"
+                        }
+                    },
+                    {
+                        "keyword": "And ",
+                        "line": 9,
+                        "match": {
+                            "location": "StepsDefinationsFile.LoginPage.clicks_on_login_button()"
+                        },
+                        "name": "clicks on login button",
+                        "result": {
+                            "status": "passed"
+                        }
+                    },
+                    {
+                        "keyword": "Then ",
+                        "line": 10,
+                        "match": {
+                            "location": "StepsDefinationsFile.LoginPage.user_is_navigate_to_the_home_page()"
+                        },
+                        "name": "user is navigate to the home page",
+                        "result": {
+                            "status": "passed"
+                        }
+                    }
+                ],
+                "type": "scenario"
+            }
+        ],
+        "id": "feature-to-test-login-functionality",
+        "keyword": "Feature",
+        "line": 3,
+        "name": "feature to test login functionality",
+        "tags": [
+        ],
+        "uri": "file:src/test/resources/Features/Login.feature"
+    }
+]
